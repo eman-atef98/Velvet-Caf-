@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Café</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg  navbar-light bg-danger bg-opacity-50 fixed-top    z-3  "  >
+            <div class="container-fluid   ">
+                <img src="image/no.jpg" alt="Logo"  style=" width: 80px;height: 75px;object-fit: contain;">
+                
+                <a class="navbar-brand   fs-2 text-white border-end border-light pe-3 border-2" href="#" style="color: var(--primary-color);"><b>&nbsp; Velvet Café</b></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0  fs-5  ">
+                        <li class="nav-item ">
+                        <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link text-light" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                           Menu
+                        </a>
+                        <ul class="dropdown-menu  bg-light bg-opacity-50" style="border: 1px solid rgb(255, 255, 255);">
+                            <li><a class="dropdown-item text-uppercase" href="#">Cakes</a></li>
+                            <li><a class="dropdown-item text-uppercase" href="#">Brownies</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-uppercase" href="#">pancakes</a></li>
+                            <li><a class="dropdown-item text-uppercase" href="#">Macarons</a></li>
+                            <li><a class="dropdown-item text-uppercase" href="#">Ice Cream</a></li>
+                            <li><a class="dropdown-item" href="#">MORE...</a></li>
+                        </ul>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link  text-white" href="#" >Order Now</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2 px-3 fs-5 focus-ring focus-ring-light " type="search" placeholder="Search" aria-label="Search"/>
+                        <button class="btn btn-success fs-5  mx-3 focus-ring focus-ring-light " type="submit">Search</button>
+                        <button type="button" class="btn fs-5 text-light login-btn focus-ring focus-ring-light" data-bs-toggle="modal" data-bs-target="#exampleModal" style="border: 1px solid white;">Login</button>
+                    </form>
+                </div>      
+            </div>
+        </nav><!-- /navbar -->
+
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content rounded pb-3 px-4">
+
+                    <div class="modal-header border-0">
+                        <h1 class="modal-title fs-2 mt-n2" id="exampleModalLabel">Log in</h1>
+                        <button type="button" class="btn-close focus-ring focus-ring-success" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body pt-1">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Email address</label>
+                                <input type="email" placeholder="Enter your email" class="form-control border-success focus-ring focus-ring-success">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <input type="password" placeholder="****" class="form-control border-success focus-ring focus-ring-success">
+                            </div>
+
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input  border-success focus-ring focus-ring-success text-success">
+                                <label class="form-check-label">Remember me</label>
+                            </div>
+
+                            <button type="button" class="btn btn-success fs-5 w-100" data-bs-dismiss="modal">Log in</button>
+                        </form>
+                    </div>
+                </div>    
+            </div>
+        </div><!-- /modal fade -->
+               
+
+        
+    </header><!-- //header -->
+
+    <main>
+
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" >
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+            
+ 
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="image/kk.jpg" class="d-block w-100" alt="..." style="width: 100%;height: 100%;">
+                    <div class="carousel-caption  d-md-block border border-light bg-dark bg-opacity-50 text-light m-auto mb-5 py-4  rounded" style="max-width: 900px;">
+                        <h5 class="text-uppercase">Hot Mocha with Marshmallow</h5>
+                        <p>Rich espresso meets chocolate, topped with fluffy marshmallows for cozy warmth.</p>
+                        <button type="button" class="btn  btn-lg btn-success  focus-ring focus-ring-success ">Contact Us</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image/ffjpg.jpg" class="d-block w-100" alt="..." style="width: 100%;height: 100%;">
+                    <div  class="carousel-caption  d-md-block border border-light bg-dark bg-opacity-50 text-light m-auto mb-5 py-3 rounded" style="max-width:900px;">
+                        <h5 class="text-uppercase">Christmas Cookies</h5>
+                        <p>Festive buttery cookies baked with spices, decorated colorfully, spreading warmth and joy.</p>
+                       <button type="button" class="btn btn-lg btn-success focus-ring focus-ring-light  ">Contact Us</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image/uuu.jpg" class="d-block w-100" alt="..." style="width: 100%;height: 100%;">
+                    <div class="carousel-caption  d-md-block border border-light bg-dark bg-opacity-50 text-light m-auto mb-5 py-3 rounded" style="max-width:900px;">
+                        <h5 class="text-uppercase">Fresh Fruit Cake</h5>
+                        <p>A light cake layered with fresh fruits, creamy filling, and refreshing natural sweetness.</p>
+                        <button type="button" class="btn btn-lg btn-success focus-ring focus-ring-light ">Contact Us</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="image/aa.jpg" class="d-block w-100" alt="..." style="width: 100%;height: 100%;">
+                    <div class="carousel-caption  d-md-block border border-light bg-dark bg-opacity-50 text-light m-auto mb-5 py-3 rounded" style="max-width:900px;">
+                        <h5 class="text-uppercase">Hot Chocolate with Marshmallows</h5>
+                        <p>Creamy chocolate drink topped with soft marshmallows, a cozy festive winter favorite.</p>
+                        <button type="button" class="btn btn-lg btn-success focus-ring focus-ring-light ">Contact Us</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" style="transform: scale(2);" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                <span class="carousel-control-next-icon" style="transform: scale(2);" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="d-flex flex-column position-fixed top-50 end-0 translate-middle-y me-2 gap-3 z-3 icons" style="cursor: pointer;">
+            <a><i class="fab fa-facebook-square text-success fa-3x"></i></a>
+            <a><i class="fab fa-twitter-square text-success fa-3x "></i></a>
+            <a><i class="fab fa-whatsapp-square text-success fa-3x "></i></a>
+            <a><i class="fab fa-instagram-square text-success fa-3x "></i></a>
+            <a><i class="fab fa-linkedin text-success  fa-3x "></i></a>
+        </div>
+        
+    </main><!-- /main -->
+    
+    <section>
+        <div class="container-fluid rounded   box-1   p-3 " style=" background: linear-gradient(to top, rgba(255, 0, 0, 0.605), rgb(223, 159, 159));">
+            <h5 class="card-title fw-bold fs-3 text-light ">Welcome</h5>
+            <p class="card-text py-1 text-light">Welcome to Velvet Café, your perfect escape into a world of sweetness and comfort. We specialize in freshly made desserts, rich chocolates, and delightful treats crafted with the finest ingredients. At sweet retreat, every detail is made with love to bring you joy, warmth, and unforgettable flavors in every bite.</p>
+            <button  class="btn btn-success focus-ring focus-ring-success ">Learn More</button>
+        </div>
+        <hr>
+
+
+        <div class="container-fluid p-5  box-2  " style=" background-color: rgb(220 53 69 / 83%);" >
+            <h2 class="text-center text-light"> <i> .. The Most Famous Dessert And Drink In  Velvet Café ..</i></h2>
+        </div>
+
+        <div class="accordion  accordion-flush border border-danger rounded  mt-4" id="accordionFlushExample bg-danger" >
+            <div class="accordion-item rounded-top-1 ">
+                <h2 class="accordion-header ">
+                    <button class="accordion-button  rounded-top-1 collapsed bg-danger bg-opacity-50 text-light fs-5" style=" min-height: 55px ; " type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                        <b> Cold Drinks ❄️ </b>
+                    </button>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body  " style=" font-weight: 600;">Even in winter, our cold drinks offer a refreshing twist. From iced coffees to chilled smoothies, each drink is crafted to give you a cool and delightful experience despite the chilly season.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button   collapsed bg-danger bg-opacity-50  text-light fs-5" style="min-height: 55px ;"  type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                        <b>Hot Drinks ☕</b>
+                    </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body " style=" font-weight: 600;">Warm and comforting, our winter drinks are perfect for chilly days. From creamy hot chocolates to spiced lattes, each cup is crafted to bring warmth and cheer during the cozy winter season.</div>
+                </div>
+            </div>
+            <div class="accordion-item rounded-bottom-1">
+                <h2 class="accordion-header">
+                    <button class="accordion-button rounded-bottom-1  collapsed bg-danger bg-opacity-50 text-light fs-5" style="min-height: 55px ;"  type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                        <b>Special Desserts 🍰</b> 
+                    </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse  " data-bs-parent="#accordionFlushExample" >
+                    <div class="accordion-body  "style=" font-weight: 600; "> Discover our special desserts, carefully crafted with the finest ingredients . From classic favorites to unique creations, each dessert is designed to delight your taste buds and make every moment special.</div>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+    </section><!-- /The Most -->
+
+    <section>
+        <div class="container-fluid  rounded py-4" style="background-color: rgb(220 53 69 / 83%);"  >
+            <h3 class="text-light text-center fs-2"><i>Translate from Arabic to English</i></h3>
+        </div>
+        <div class="container-fluid  py-3 rounded" style="background: linear-gradient(to top, rgba(255, 0, 0, 0.605), rgb(223, 159, 159)); min-height:295px;">
+            <span class="text-light  fs-3 fw-bold">Write And Translate  </span>
+            <span class="   fs-3 fw-bold"> &nbsp Click Here</span>
+            <br>
+            <button type="button" class="btn copy-btn   text-light bg-success  focus-ring focus-ring-success mt-2 mb-4" data-bs-toggle="modal" data-bs-target="#exampleModal-2">Copy</button>
+            <span class="badge border rounded-pill ms-2  copied-span" >Copied!</span>
+
+            <br>
+            <div class="modal fade copy-1" id="exampleModal-2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content ">
+                        <div class="modal-header">
+                            <h1 class="modal-title text-success  fs-4" id="exampleModalLabel">Velvet Café</h1>
+                            <button type="button" class="btn-close focus-ring focus-ring-success" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body fs-5 ">
+                           the message copied
+                        </div>
+                        <div class="modal-footer  border-0">
+                            <button type="button" class="btn btn-success" data-bs-dismiss="modal">OK</button>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <textarea class="form-control textarea-1 focus-ring focus-ring-danger " rows="5" id="translate" name="text" placeholder="translate:" style="font-size: 17px; "></textarea>
+        </div>
+
+        <hr>
+
+        <div class="container-fluid  rounded py-4" style="background-color: rgb(220 53 69 / 83%);"  >
+            <h3 class="text-light text-center fs-2"><i>Translate from Arabic to Frensh</i></h3>
+        </div>
+        <div class="container-fluid  py-3 rounded" style="background: linear-gradient(to top, rgba(255, 0, 0, 0.605), rgb(223, 159, 159));min-height:295px;">
+            <span class="text-light  fs-3 fw-bold">Write And Translate  </span>
+            <span class="   fs-3 fw-bold"> &nbsp Click Here</span>
+            <br>
+            <button type="button" class="btn copy-btn    text-light bg-success  focus-ring focus-ring-success mt-2 mb-4" data-bs-toggle="modal" data-bs-target="#exampleModal-2">Copy</button>
+            <span class="badge border rounded-pill ms-2 copied-span" >Copied!</span>
+
+            <br>
+            <div class="modal fade copy-1" id="exampleModal-2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content ">
+                        <div class="modal-header">
+                            <h1 class="modal-title text-success  fs-4" id="exampleModalLabel">Velvet Café</h1>
+                            <button type="button" class="btn-close focus-ring focus-ring-success" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body fs-5 ">
+                           the message copied
+                        </div>
+                        <div class="modal-footer  border-0">
+                            <button type="button" class="btn btn-success" data-bs-dismiss="modal">OK</button>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <textarea class="form-control textarea-1 focus-ring focus-ring-danger " rows="5" id="translate" name="text" placeholder="translate:" style="font-size: 17px; "></textarea>
+        </div>
+
+        <hr>
+
+        <div class="container-fluid  rounded py-4" style="background-color: rgb(220 53 69 / 83%);"  >
+            <h3 class="text-light text-center fs-2"><i>Translate from Arabic to German</i></h3>
+        </div>
+        <div class="container-fluid  py-3 rounded" style="background: linear-gradient(to top, rgba(255, 0, 0, 0.605), rgb(223, 159, 159));min-height:295px;">
+            <span class="text-light  fs-3 fw-bold">Write And Translate  </span>
+            <span class="   fs-3 fw-bold"> &nbsp Click Here</span>
+            <br>
+            <button type="button" class="btn copy-btn    text-light bg-success  focus-ring focus-ring-success mt-2 mb-4" data-bs-toggle="modal" data-bs-target="#exampleModal-2">Copy</button>
+            <span class="badge border rounded-pill ms-2 copied-span" >Copied!</span>
+
+            <br>
+            <div class="modal fade copy-1" id="exampleModal-2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content ">
+                        <div class="modal-header">
+                            <h1 class="modal-title text-success  fs-4" id="exampleModalLabel">Velvet Café</h1>
+                            <button type="button" class="btn-close focus-ring focus-ring-success" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body fs-5 ">
+                           the message copied
+                        </div>
+                        <div class="modal-footer  border-0">
+                            <button type="button" class="btn btn-success" data-bs-dismiss="modal">OK</button>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <textarea class="form-control textarea-1 focus-ring focus-ring-danger " rows="5" id="translate" name="text" placeholder="translate:" style="font-size: 17px; "></textarea>
+        </div>
+        <hr>
+        
+    </section><!-- /Translate from  -->
+
+    <section>
+        <div class="container-fluid img-1" style="background-image: url(image/iii.jpg); background-size: cover ;  background-attachment: fixed; background-position: center top;  height: 350px ;">
+            
+           
+        </div>
+    </section><!-- /background-image-1 -->
+
+    <section> 
+        <div class="container-fluid p-4 mt-5 rounded" style="background-color: rgb(220 53 69 / 83%);">
+            <h3 class="  text-center text-light fs-2"><i>.. Popular Dessert And Drink  in Velvet Café ..</i></h3>
+        </div>
+       
+        <div class="container my-5">
+            <div class="row  card-8 justify-content-center gx-4  gy-5"  >
+
+
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px;">
+                        <img src="image/hh.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Cup Cake</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Sweet Cake is a small, soft, and tasty treat, often topped with frosting or decorations, perfect for a quick snack anytime delicious.
+                        </p>
+                    </div>
+                </div>
+
+                
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px;">
+                        <img src="image/xx.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Christmas Cake</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Cake made with dried fruits and warm spices, traditionally enjoyed during the Christmas holiday season everywhere.
+                        </p>
+                    </div>
+                </div>
+
+            
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px;">
+                        <img src="image/dd.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Jello Fluff</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Light, soft, and creamy dessert made with gelatin, whipped cream, and fruit, perfect for a sweet treat anytime everyone loves.
+                        </p>
+                    </div>
+                </div>
+
+            
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px;">
+                        <img src="image/ee.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Hot Chocolate</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Hot Chocolate is a warm, sweet drink made with melted chocolate and milk, perfect for cozy moments during cold days.
+                        </p>
+                    </div>
+                </div>
+
+                
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px;">
+                        <img src="image/oo.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Milk Tea</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Milk Tea is a warm, creamy beverage made by combining tea with milk, perfect for a relaxing drink anytime.
+                        </p>
+                    </div>
+                </div>
+
+                
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px;">
+                        <img src="image/pp.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Apple Cider</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Apple Cider is a sweet, tangy drink made from fresh apples, often served warm or cold, perfect for cozy occasions.
+                        </p>
+                    </div>
+                </div>
+
+                
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2 w-100" style="height:450px; margin-top: 23px;">
+                        <img src="image/vv.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Reindeer Shot</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Reindeer Shot is a fun drink often made with coffee liqueur, peppermint, and cream, perfect for holiday celebrations.
+                        </p>
+                    </div>
+                </div>
+
+            
+                <div class="col-xl-4 col-lg-4 col-sm-6  col-10 d-flex justify-content-center">
+                    <div class="card px-2  ms-xl-4 w-100" style="height:450px; margin-top: 23px;">
+                        <img src="image/jj.jpg" class="card-img-top rounded-1 mt-2" style="height:240px;">
+                        <h4 class="text-uppercase mt-3 text-danger"><i>Cocktails</i></h4>
+                        <div class="d-flex">
+                        <a href="#" class="btn btn-success px-4 ms-auto">SHOW</a>
+                        </div>
+                        <p class="fs-6 mt-2 text-dark">
+                            Cocktails are mixed drinks made with various spirits, juices, and flavorings, perfect for parties or relaxing social occasions.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section><!-- /Popular Dessert  -->
+
+    <section >
+       <div class="container-fluid img-g"  style="background-image: url(image/ll.jpg); background-size: cover ;  background-attachment: fixed; background-position: center top;  height: 350px ;    margin-top: 94px;">
+            
+           
+        </div>
+        <hr> 
+    </section><!-- /background-image-2 -->
+
+    <section>
+
+        <div class="container-fluid py-4 rounded " style="background-color: rgb(220 53 69 / 83%);" >
+            <h2 class="text-center text-light"> <i>.. Thanks For ..</i></h2>
+        </div> 
+
+        <div class="container-fluid">
+            <div class="container  " style="margin-top:79px">
+
+                <div class="row justify-content-center  "style=" gap:35px;">
+
+                
+                    <div class="col-12 col-sm-4 col-lg-3">
+                        <div class="card card-name text-bg-dark mx-auto w-100 responsive-card" style="max-width:290px; min-height: 250px; border-radius:20px; position:relative; display: flex;">
+
+                            <img src="image/chef1.jpg" class="card-img" style="object-fit:fill; border-radius:20px; position:absolute; height:100%; width:100%; z-index:0;">
+
+                            <div class="card-img-overlay d-flex flex-column justify-content-between px-3 py-2" style="background-color:rgba(0,0,0,.4); border-radius:20px; position:relative; z-index:1; height: auto; min-height: 250px;">
+                                
+                               
+                                    <h6 class="card-title text-capitalize pt-2"><i><b>all thanks and appreciation</b></i></h6>
+                                    <p class="card-text">🕔 December 20, 2025</p>
+                               
+
+                                <div class="img-inf" style="margin-top:auto;">
+                                    <img src="image/chef1.jpg" class="rounded-pill border border-2 border-light " style="width:70px; height:90px; object-fit:cover;">
+                                    <p class="mb-0">Ch. Oliver Stone</p>
+                                    <p class="mb-0" ><i>Coffee Specialist</i></p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="col-12 col-sm-4 col-lg-3">
+                        <div class="card card-name text-bg-dark mx-auto w-100 responsive-card" style="max-width:290px; min-height: 250px; border-radius:20px; position:relative; display: flex;">
+
+                            <img src="image/chef2.jpg" class="card-img" style="object-fit:fill; border-radius:20px; position:absolute; height:100%; width:100%; z-index:0;">
+
+                            <div class="card-img-overlay d-flex flex-column justify-content-between px-3 py-2" style="background-color:rgba(0,0,0,.4); border-radius:20px; position:relative; z-index:1; height: auto; min-height: 250px;">
+                                
+                                <div>
+                                    <h6 class="card-title text-capitalize pt-2"><i><b>all thanks and appreciation</b></i></h6>
+                                    <p class="card-text">🕔 December 20, 2025</p>
+                                </div>
+
+                                <div class="img-inf" style="margin-top:20px;">
+                                    <img src="image/chef2.jpg" class="rounded-pill border border-2 border-light" style="width:70px; height:90px; object-fit:fill;">
+                                    <p class="mb-0">Ch. Oliver Stone</p>
+                                    <p class="mb-0"><i>Coffee Specialist</i></p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="col-12 col-sm-4 col-lg-3">
+                        <div class="card card-name text-bg-dark mx-auto w-100 responsive-card" style="max-width:290px; min-height: 250px; border-radius:20px; position:relative; display: flex;">
+
+                            <img src="image/chef3.jpg" class="card-img" style="object-fit:fill; border-radius:20px; position:absolute; height:100%; width:100%; z-index:0;">
+
+                            <div class="card-img-overlay d-flex flex-column justify-content-between px-3 py-2" style="background-color:rgba(0,0,0,.4); border-radius:20px; position:relative; z-index:1; height: auto; min-height: 250px;">
+                                
+                                <div>
+                                    <h6 class="card-title text-capitalize pt-2"><i><b>all thanks and appreciation</b></i></h6>
+                                    <p class="card-text">🕔 December 20, 2025</p>
+                                </div>
+
+                                <div class="img-inf" style="margin-top:20px;">
+                                    <img src="image/chef3.jpg" class="rounded-pill border border-2 border-light" style="width:70px; height:90px; object-fit:cover;">
+                                    <p class="mb-0">Ch. Oliver Stone</p>
+                                    <p class="mb-0"><i>Coffee Specialist</i></p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div> 
+              
+    </section><!-- /.. Thanks For .. -->
+
+    <section>
+        <h2 class="text-center  text-danger" style="margin-top: 100px;"><b><i>.. Café News ..</i></b></h2>
+         <div class="container d-flex flex-column gap-4  " style="margin-top: 42px;">
+            <div class="card car-news mb-3  mx-auto rounded-1 px-2 " style="max-width: 1170px;min-height: 362px; ">
+                <div class="row g-0 h-100 " >
+                    <div class="col-md-4 order-md-1 news-image " style="clip-path: polygon(0 0, 100% 0, 100% 100%, 17% 100%);">
+                        <img src="image/sw1.jpg" class="img-fluid news-img  w-100 h-100 object-fit-cover d-none d-md-block " alt="...">
+                        <img src="image/sw1.jpg"class="img-fluid w-100  h-100 object-fit-fill d-block d-md-none">
+                    </div>
+                    <div class="col-md-8 ">
+                        <div class="card-body card-color">
+                            <h5 class="card-title text-danger " style="font-size: 31px;"> <b><i>Ice Cream</i></b> </h5>
+                            <p class="card-text border-bottom  border-success border-4 pb-2 d-inline-block fw-bold " ><small>Sat.Dec 20th 2025</small> </p>
+                            <p class="card-text mb-4 text-capitalize">Christmas is a magical season, and enjoying a special ice cream flavor makes it even more delightful. rich vanilla blended with hints of cinnamon, nutmeg, and a touch of clove brings warm holiday memories. peppermint swirls add a refreshing twist, reminiscent of candy canes hanging on Christmas trees. chocolate chunks melt in every bite, while festive red and green sprinkles bring a cheerful holiday spirit. a drizzle of caramel or fudge adds a luxurious sweetness that enhances the creamy texture. topped with crushed nuts or mini marshmallows, this ice cream is a treat for both children and adults.</p>
+                            <a tabindex="0"  class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1" ><i class="fas fa-microphone-alt text-light"></i> Podcast</a> 
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1"><i class="far fa-clock me-1"></i> 43 mins</a>
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 "><i class="fas fa-play"></i> Play Episode </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card car-news mb-3 rounded-1 mx-auto px-2 " style="max-width: 1170px;min-height: 362px">
+                <div class="row g-0 h-100 " >
+                    <div class="col-md-4   news-image" style="clip-path: polygon(0 0, 100% 0, 73% 100%, 0 100%);">
+                        <img src="image/sw3.jpg" class="img-fluid news-img w-100 h-100 object-fit-cover d-none d-md-block" alt="...">
+                        <img src="image/sw3.jpg"class="img-fluid w-100  h-100 object-fit-fill d-block d-md-none">
+                    </div>
+                    <div class="col-md-8 ">
+                        <div class="card-body card-color">
+                            <h5 class="card-title text-danger" style="font-size: 31px;"> <b><i>Pancakes</i></b></h5>
+                            <p class="card-text border-bottom  border-success border-4 pb-2 d-inline-block fw-bold"><small>Sat.Dec 20th 2025</small></p>  
+                            <p class="card-text mb-5 text-capitalize">Christmas is a magical season, and enjoying a special pancake flavor makes it even more delightful. fluffy pancakes blended with hints of cinnamon, nutmeg, and a touch of ginger bring warm holiday memories. drizzled with maple syrup or chocolate sauce, they add a sweet festive twist. fresh berries, cranberries, or peppermint pieces bring color and a cheerful holiday spirit. a sprinkle of powdered sugar or a dollop of whipped cream enhances every bite. topped with crushed nuts or chocolate chips, these pancakes are a treat for both children and adults.</p>
+                            <a tabindex="0"  class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1" ><i class="fas fa-microphone-alt text-light"></i> Podcast</a> 
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1"><i class="far fa-clock me-1"></i> 43 mins</a>
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 "><i class="fas fa-play"></i> Play Episode </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card car-news mb-3 rounded-1 mx-auto px-2" style="max-width: 1170px;min-height: 362px">
+                <div class="row g-0 h-100 " >
+                    <div class="col-md-4 order-md-1   news-image " style="clip-path: polygon(0 0, 100% 0, 100% 100%, 17% 100%);">
+                        <img src="image/sw2.jpg" class="img-fluid  news-img w-100 h-100 object-fit-cover d-none d-md-block" alt="...">
+                        <img src="image/sw2.jpg"class="img-fluid w-100  h-100 object-fit-fill d-block d-md-none">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body card-color">
+                            <h5 class="card-title text-danger" style="font-size: 31px;"> <b><i>Marshmallow Fudge</i></b> </h5>
+                            <p class="card-text border-bottom  border-success border-4 pb-2 d-inline-block fw-bold"><small>Sat.Dec 20th 2025</small></p>
+                            <p class="card-text mb-4 text-capitalize">Marshmallow Fudge is a delicious sweet treat that combines creamy chocolate with soft, fluffy marshmallows. Its smooth texture melts in your mouth, making it a favorite dessert for all ages. The fudge is often made by gently mixing chocolate, butter, and sugar, then folding in the marshmallows. It can be cut into squares and served as a snack or dessert at parties. Many people enjoy adding nuts or sprinkles for extra flavor and crunch. Marshmallow Fudge is also perfect for gifting during holidays and special occasions. Marshmallow Fudge is a delightful and comforting treat loved by chocolate .</p>
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1" ><i class="fas fa-microphone-alt text-light"></i> Podcast</a> 
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1"><i class="far fa-clock me-1"></i> 43 mins</a>
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 "><i class="fas fa-play"></i> Play Episode </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card car-news mb-3 rounded-1 mx-auto px-2" style="max-width: 1170px;min-height: 362px">
+                <div class="row g-0 h-100 " >
+                    <div class="col-md-4  news-image" style="clip-path: polygon(0 0, 100% 0, 73% 100%, 0 100%);">
+                        <img src="image/sw4.jpg" class="img-fluid news-img w-100 h-100 object-fit-cover d-none d-md-block" alt="...">
+                        <img src="image/sw4.jpg"class="img-fluid w-100  h-100 object-fit-fill d-block d-md-none">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body card-color">
+                            <h5 class="card-title text-danger" style="font-size: 31px;"> <b><i>Macaron</i></b></h5>
+                            <p class="card-text border-bottom  border-success border-4 pb-2 d-inline-block fw-bold"><small>Sat.Dec 20th 2025</small></p>
+                            <p class="card-text mb-5 text-capitalize ">Christmas is a magical season, and enjoying a special macaron flavor makes it even more delightful. delicate macarons blended with hints of cinnamon, nutmeg, and a touch of ginger bring warm holiday memories. filled with chocolate ganache, caramel, or peppermint cream, they add a sweet festive twist, reminiscent of candy canes and holiday treats. festive colors like red, green, and gold bring joy and a cheerful holiday spirit. a light dusting of powdered sugar or cocoa enhances their elegant appearance. these macarons are a treat for both children and adults.</p>
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1" ><i class="fas fa-microphone-alt text-light "></i> Podcast</a> 
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4 me-1"><i class="far fa-clock me-1"></i> 43 mins</a>
+                            <a tabindex="0" class="btn btn-danger focus-ring focus-ring-danger mt-4  "><i class="fas fa-play"></i> Play Episode </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+    </section><!-- /Café News -->
+
+    <section>
+       
+        <div class="container d-flex justify-content-center" style="margin-top:85px;">
+            <div class="row justify-content-center  g-5" style="gap: 75px;">
+                
+                <div class="col-12 col-sm-auto  ">
+                    <div class="card card-links mx-auto" style="width:10rem;height:180px;background-image:url(image/bg.jpg); box-shadow:5px 5px 9px 2px #0000008a;">
+                        <h5 class="card-title text-center mt-3 text-light"><b><i>Subscribe Now</i></b></h5>
+                        <div class="card-body m-auto text-center">
+                            <img src="image/fa.jpg" class="rounded-circle" style="width:70px;height:70px;margin-top:-10px;" alt="">
+                            <a class="card-link text-light d-inline-block mt-3 fs-5">
+                                <b><i>Go To Link</i></b>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="col-12 col-sm-auto  ">
+                    <div class="card card-links mx-auto" style="width:10rem;height:180px;background-image:url(image/bg.jpg); box-shadow:5px 5px 9px 2px #0000008a;">
+                        <h5 class="card-title text-center mt-3 text-light"><b><i>Subscribe Now</i></b></h5>
+                        <div class="card-body m-auto text-center">
+                            <img src="image/te.jpg" class="rounded-circle" style="width:70px;height:70px;margin-top:-10px;" alt="">
+                            <a class="card-link text-light d-inline-block mt-3 fs-5">
+                                <b><i>Go To Link</i></b>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="col-12 col-sm-auto  ">
+                    <div class="card card-links mx-auto" style="width:10rem;height:180px;background-image:url(image/bg.jpg); box-shadow:5px 5px 9px 2px #0000008a;">
+                        <h5 class="card-title text-center mt-3 text-light"><b><i>Subscribe Now</i></b></h5>
+                        <div class="card-body m-auto text-center">
+                            <img src="image/ti.jpg" class="rounded-circle" style="width:70px;height:70px;margin-top:-10px;" alt="">
+                            <a class="card-link text-light d-inline-block mt-3 fs-5">
+                                <b><i>Go To Link</i></b>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-auto ">
+                    <div class="card card-links mx-auto" style="width:10rem;height:180px;background-image:url(image/bg.jpg); box-shadow:5px 5px 9px 2px #0000008a;">
+                        <h5 class="card-title text-center mt-3 text-light"><b><i>Subscribe Now</i></b></h5>
+                        <div class="card-body m-auto text-center">
+                            <img src="image/tw.jpg" class="rounded-circle" style="width:70px;height:70px;margin-top:-10px;" alt="">
+                            <a class="card-link text-light d-inline-block mt-3 fs-5">
+                                <b><i>Go To Link</i></b>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section><!-- /Subscribe Now -->
+    
+    <footer>
+        
+         <div class="container-fluid bg-danger bg-opacity-50" style="margin-top:125px;">
+            <br>
+            <hr>
+
+            <div class="container">
+
+                <div class="row justify-content-center align-items-center text-center text-light " style="margin: -3px 0;" >
+
+                    <div class="col-12 col-sm-4">
+                        <img src="image/no.jpg" class="img-fluid mb-2" style="width: 120px;height:120px;" alt="">
+                        <p class="fs-5 "><b><i>Good Café</i></b></p>
+                        
+                        <div class="d-sm-none mt-2">
+                            <p>Tel: 000-000-000</p>
+                            <p>Address: EGYPT</p>
+                            <p>Fax: 000-000-000</p>
+                            <hr class=" mt-4"> 
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-4">
+                        <img src="image/no.jpg" class="img-fluid mb-2" style="width: 120px;height:120px;" alt="">
+                        <p class="fs-5 "><b><i>Important Links</i></b></p>
+                        
+                        <div class="d-sm-none mt-2">
+                            <p>Visit Us</p>
+                            <p>Take A Look</p>
+                            <p>Your Satisfaction Is Our Priority</p>
+                            <hr class=" mt-4"> 
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-4">
+                        <img src="image/no.jpg" class="img-fluid mb-2" style="width: 120px;height:120px;" alt="">
+                        <p class="fs-5 "><b><i>Vision</i></b></p>
+                        
+                        <div class="d-sm-none mt-2">
+                            <p>Services For All</p>
+                            <p>Provide Best Services</p>
+                            <p>You Will Discover Sweet Perfection</p>
+                        </div>
+                    </div>
+
+                </div>
+            
+                <hr class="d-none d-sm-block">
+
+                <div class="row justify-content-center text-center text-light fs-6  d-none d-sm-flex"style="margin: 17px 0;">
+                    <div class="col-sm-4">
+                        <p>Tel: 000-000-000</p>
+                        <p>Address: EGYPT</p>
+                        <p>Fax: 000-000-000</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p >Visit Us</p>
+                        <p >Take A Look</p>
+                        <p >Your Satisfaction Is Our Priority</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p >Services For All</p>
+                        <p >Provide Best Services</p>
+                        <p >You Will Discover Sweet Perfection</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <p class="text-light text-center fs-5 mb-0" style="padding: 13px;margin-top: -13px;">
+                <b><i>&copy; 2025 Velvet Café. All Right Reserved. Designed By EMAN Atef.</i></b>
+            </p>
+        </div> 
+    </footer><!-- //footer -->
+
+
+
+
+
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+
+</body>
+</html>
